@@ -20,6 +20,9 @@ In the authentication section, add the following *Redirect URL* as *web plattfor
 Make sure, that Implicit grant is not enabled and the application is set to **Single tenant**.
 <img src="https://github.com/maxi07/Teams-Presence/raw/master/doc/authentication.png" align="center">
 
+## Make Application Public
+Device code flow is available only in public client applications. You will later register your device with a registration code from the [device login page](https://www.microsoft.com/devicelogin).
+
 ## Finished!
 You will find your **Application (client) ID** and **Directory (tenant) ID** at the overview blade of the application.
 
