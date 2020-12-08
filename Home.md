@@ -15,3 +15,6 @@ Please check the following
 
 ## My pHAT returns error codes
 Please see the section [error codes](https://github.com/maxi07/Teams-Presence/wiki/Error-codes)
+
+## I am receiving an empty JSON response
+Please make sure, that you have enabled the presence.read scope in your Azure AD app.
