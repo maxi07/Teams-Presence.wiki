@@ -8,8 +8,8 @@ To make the script run at startup, follow these steps. This will run the script 
 #!/bin/bash
 
 # Start teams-presence
-cd ~/teams-presence/
-python3 teams-presence.py
+cd ~/Teams-Presence/
+sudo python3 teams-presence.py
 exit
 ```
 
